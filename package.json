@@ -1,0 +1,21 @@
+{
+  "name": "llmforddx",
+  "version": "1.0.0",
+  "description": "Prompt experiment suite for interactive LLM differential diagnosis and triage scenarios.",
+  "main": "src/run.js",
+  "scripts": {
+    "run": "node src/run.js",
+    "report": "node src/report.js",
+    "export:adjudication": "node src/exportAdjudication.js",
+    "smoke": "node src/smoke.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.39.1",
+    "pdf-parse": "^2.4.5"
+  }
+}
